@@ -1,0 +1,16 @@
+hyperskill_project:
+  id: 281
+  ide_files: https://hyperskill.org/api/projects/281/additional-files/additional_files.json
+  is_template_based: false
+  use_ide: true
+update_date: "Fri, 24 Apr 2026 10:28:02 UTC"
+stages:
+  - id: 1426
+    step: 22320
+    is_completed: false
+  - id: 1427
+    step: 22321
+    is_completed: false
+  - id: 1428
+    step: 22322
+    is_completed: false

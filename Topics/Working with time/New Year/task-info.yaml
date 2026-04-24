@@ -1,0 +1,18 @@
+type: code
+custom_name: New Year!
+files:
+  - name: main.go
+    visible: true
+    highlight_level: NONE
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/23542#comment
+status: Failed
+feedback:
+  message: |
+    Compilation error
+    # command-line-arguments
+    ./main.go:26:9: undefined: fmt
+    ./main.go:28:9: undefined: fmt
+  time: "Fri, 24 Apr 2026 11:15:01 UTC"
+record: -1
+submission_language: go

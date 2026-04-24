@@ -1,0 +1,16 @@
+type: code
+custom_name: Jerry's best friends ever!
+files:
+  - name: main.go
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/17211#comment
+status: Solved
+feedback:
+  message: |-
+    <html>George Costanza is one of Jerry's best friends
+
+    Well done! 👓🧑🏻‍🦲👔</html>
+  time: "Fri, 24 Apr 2026 10:50:09 UTC"
+record: -1
+submission_language: go
